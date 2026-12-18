@@ -8634,12 +8634,16 @@
     {
       "song_id": "4TDUhoWGoOX",
       "title": "sea-through communication",
-      "artist_ids": []
+      "artist_ids": [
+        "IdMCqnF5vXI"
+      ]
     },
     {
       "song_id": "HTpQjo-Pp4D",
       "title": "STARS",
-      "artist_ids": []
+      "artist_ids": [
+        "8K6xThO0cKm"
+      ]
     }
   ]
 }
