@@ -8648,27 +8648,37 @@
     {
       "song_id": "gF8-qOrPD7Z",
       "title": "アンビバレント",
-      "artist_ids": []
+      "artist_ids": [
+        "AJpskg40ihg" 
+      ]
     },
     {
       "song_id": "I7bWPZk_i0A",
       "title": "告白",
-      "artist_ids": []
+      "artist_ids": [
+        "IobkuVUJXlZ"
+      ]
     },
     {
       "song_id": "219usr1Ubdl",
       "title": "烏",
-      "artist_ids": []
+      "artist_ids": [
+        "KovTBvsOIbH"
+      ]
     },
     {
       "song_id": "a3_ivR9O2Cy",
       "title": "WISH",
-      "artist_ids": []
+      "artist_ids": [
+        "h7kj860OyvV"
+      ]
     },
     {
       "song_id": "XwUv7L09B6g",
       "title": "雪、無音、窓辺にて。",
-      "artist_ids": []
+      "artist_ids": [
+        "4tunGp-obTt"
+      ]
     }
   ]
 }
